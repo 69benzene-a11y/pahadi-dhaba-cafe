@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#FAF8F5">
+  <meta name="description" content="Discover Pahadi Dhaba and Cafe in Patharagadia, Bhubaneswar. Explore our Indian, tandoor and Chinese menu, and reserve a table on WhatsApp.">
+  <title>PAHADI DHABA AND CAFE | Bhubaneswar, Odisha</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --cream: #FAF8F5;
+      --sand: #F2EDE4;
+      --sage: #3D5A45;
+      --sage-light: #EBF0EC;
+      --terracotta: #C86D51;
+      --charcoal: #2A2E2B;
+      --muted: #646B66;
+      --stone-200: #e7e5e4;
+      --stone-300: #d6d3d1;
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { margin: 0; background: var(--cream); color: var(--charcoal); font-family: "Plus Jakarta Sans", "Segoe UI", sans-serif; }
+    a { color: inherit; text-decoration: none; }
+    button, input { font: inherit; }
+    :focus-visible { outline: 3px solid var(--terracotta); outline-offset: 3px; }
+    ::selection { background: var(--sage); color: white; }
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+
+    [class~="antialiased"] { -webkit-font-smoothing: antialiased; }
+    [class~="sticky"] { position: sticky; }
+    [class~="top-0"] { top: 0; }
+    [class~="z-50"] { z-index: 50; }
+    [class~="mx-auto"] { margin-left: auto; margin-right: auto; }
+    [class~="max-w-2xl"] { max-width: 42rem; }
+    [class~="max-w-4xl"] { max-width: 56rem; }
+    [class~="max-w-5xl"] { max-width: 64rem; }
+    [class~="max-w-6xl"] { max-width: 72rem; }
+    [class~="max-w-md"] { max-width: 28rem; }
+    [class~="w-full"] { width: 100%; }
+    [class~="w-6"] { width: 1.5rem; }
+    [class~="w-fit"] { width: fit-content; }
+    [class~="h-6"] { height: 1.5rem; }
+    [class~="shrink-0"] { flex-shrink: 0; }
+    [class~="hidden"] { display: none; }
+    [class~="inline-block"] { display: inline-block; }
+    [class~="inline-flex"] { display: inline-flex; }
+    [class~="flex"] { display: flex; }
+    [class~="grid"] { display: grid; }
+    [class~="flex-col"] { flex-direction: column; }
+    [class~="items-center"] { align-items: center; }
+    [class~="items-start"] { align-items: flex-start; }
+    [class~="items-stretch"] { align-items: stretch; }
+    [class~="justify-between"] { justify-content: space-between; }
+    [class~="justify-center"] { justify-content: center; }
+    [class~="justify-start"] { justify-content: flex-start; }
+    [class~="grid-cols-3"] { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    [class~="gap-2"] { gap: .5rem; }
+    [class~="gap-3"] { gap: .75rem; }
+    [class~="gap-4"] { gap: 1rem; }
+    [class~="gap-5"] { gap: 1.25rem; }
+    [class~="gap-8"] { gap: 2rem; }
+    [class~="gap-12"] { gap: 3rem; }
+    [class~="space-y-4"] > :not([hidden]) ~ :not([hidden]) { margin-top: 1rem; }
+    [class~="space-y-6"] > :not([hidden]) ~ :not([hidden]) { margin-top: 1.5rem; }
+    [class~="overflow-x-auto"] { overflow-x: auto; }
+    [class~="scroll-mt-24"] { scroll-margin-top: 6rem; }
+    [class~="rounded-full"] { border-radius: 9999px; }
+    [class~="rounded-2xl"] { border-radius: 1rem; }
+    [class~="rounded-3xl"] { border-radius: 1.5rem; }
+    [class~="border"] { border: 1px solid var(--stone-200); }
+    [class~="border-b"] { border-bottom: 1px solid var(--stone-200); }
+    [class~="border-t"] { border-top: 1px solid var(--stone-200); }
+    [class~="border-y"] { border-top: 1px solid var(--stone-200); border-bottom: 1px solid var(--stone-200); }
+    [class~="bg-cream"] { background-color: var(--cream); }
+    [class~="bg-cream/95"] { background-color: rgb(250 248 245 / 95%); }
+    [class~="bg-sage"] { background-color: var(--sage); }
+    [class~="bg-sageLight"] { background-color: var(--sage-light); }
+    [class~="bg-sand"] { background-color: var(--sand); }
+    [class~="bg-sand/60"] { background-color: rgb(242 237 228 / 60%); }
+    [class~="bg-sand/80"] { background-color: rgb(242 237 228 / 80%); }
+    [class~="bg-white"] { background-color: white; }
+    [class~="bg-white/80"] { background-color: rgb(255 255 255 / 80%); }
+    [class~="bg-terracotta/10"] { background-color: rgb(200 109 81 / 10%); }
+    [class~="text-charcoal"] { color: var(--charcoal); }
+    [class~="text-muted"] { color: var(--muted); }
+    [class~="text-sage"] { color: var(--sage); }
+    [class~="text-terracotta"] { color: var(--terracotta); }
+    [class~="text-white"] { color: white; }
+    [class~="text-white/70"] { color: rgb(255 255 255 / 70%); }
+    [class~="text-white/80"] { color: rgb(255 255 255 / 80%); }
+    [class~="border-stone-200/60"] { border-color: rgb(231 229 228 / 60%); }
+    [class~="border-stone-200/70"] { border-color: rgb(231 229 228 / 70%); }
+    [class~="border-stone-200/80"] { border-color: rgb(231 229 228 / 80%); }
+    [class~="border-stone-300/60"] { border-color: rgb(214 211 209 / 60%); }
+    [class~="border-stone-300/80"] { border-color: rgb(214 211 209 / 80%); }
+    [class~="font-serif"] { font-family: "Playfair Display", Georgia, serif; }
+    [class~="font-sans"] { font-family: "Plus Jakarta Sans", "Segoe UI", sans-serif; }
+    [class~="font-normal"] { font-weight: 400; }
+    [class~="font-medium"] { font-weight: 500; }
+    [class~="font-semibold"] { font-weight: 600; }
+    [class~="font-bold"] { font-weight: 700; }
+    [class~="italic"] { font-style: italic; }
+    [class~="uppercase"] { text-transform: uppercase; }
+    [class~="text-center"] { text-align: center; }
+    [class~="text-xs"] { font-size: .75rem; line-height: 1rem; }
+    [class~="text-sm"] { font-size: .875rem; line-height: 1.25rem; }
+    [class~="text-base"] { font-size: 1rem; line-height: 1.5rem; }
+    [class~="text-lg"] { font-size: 1.125rem; line-height: 1.75rem; }
+    [class~="text-2xl"] { font-size: 1.5rem; line-height: 2rem; }
+    [class~="text-3xl"] { font-size: 1.875rem; line-height: 2.25rem; }
+    [class~="text-4xl"] { font-size: 2.25rem; line-height: 2.5rem; }
+    [class~="tracking-tight"] { letter-spacing: -.025em; }
+    [class~="tracking-wider"] { letter-spacing: .05em; }
+    [class~="tracking-widest"] { letter-spacing: .1em; }
+    [class~="leading-relaxed"] { line-height: 1.625; }
+    [class~="leading-tight"] { line-height: 1.25; }
+    [class~="whitespace-nowrap"] { white-space: nowrap; }
+    [class~="transition"] { transition: all .2s ease; }
+    [class~="shadow-sm"] { box-shadow: 0 1px 2px rgb(0 0 0 / 8%); }
+    [class~="shadow-md"] { box-shadow: 0 4px 8px rgb(0 0 0 / 12%); }
+    [class~="backdrop-blur-md"] { backdrop-filter: blur(12px); }
+    [class~="bg-cream/95"][class~="backdrop-blur-md"] { background-color: rgb(250 248 245 / 95%); }
+    [class~="p-5"] { padding: 1.25rem; }
+    [class~="p-8"] { padding: 2rem; }
+    [class~="px-2.5"] { padding-left: .625rem; padding-right: .625rem; }
+    [class~="px-4"] { padding-left: 1rem; padding-right: 1rem; }
+    [class~="px-5"] { padding-left: 1.25rem; padding-right: 1.25rem; }
+    [class~="px-6"] { padding-left: 1.5rem; padding-right: 1.5rem; }
+    [class~="px-8"] { padding-left: 2rem; padding-right: 2rem; }
+    [class~="py-1"] { padding-top: .25rem; padding-bottom: .25rem; }
+    [class~="py-1.5"] { padding-top: .375rem; padding-bottom: .375rem; }
+    [class~="py-2"] { padding-top: .5rem; padding-bottom: .5rem; }
+    [class~="py-2.5"] { padding-top: .625rem; padding-bottom: .625rem; }
+    [class~="py-3"] { padding-top: .75rem; padding-bottom: .75rem; }
+    [class~="py-3.5"] { padding-top: .875rem; padding-bottom: .875rem; }
+    [class~="py-4"] { padding-top: 1rem; padding-bottom: 1rem; }
+    [class~="py-7"] { padding-top: 1.75rem; padding-bottom: 1.75rem; }
+    [class~="py-12"] { padding-top: 3rem; padding-bottom: 3rem; }
+    [class~="py-16"] { padding-top: 4rem; padding-bottom: 4rem; }
+    [class~="py-20"] { padding-top: 5rem; padding-bottom: 5rem; }
+    [class~="pb-4"] { padding-bottom: 1rem; }
+    [class~="pt-3"] { padding-top: .75rem; }
+    [class~="pt-5"] { padding-top: 1.25rem; }
+    [class~="mb-1"] { margin-bottom: .25rem; }
+    [class~="mb-3"] { margin-bottom: .75rem; }
+    [class~="mb-4"] { margin-bottom: 1rem; }
+    [class~="mb-5"] { margin-bottom: 1.25rem; }
+    [class~="mb-6"] { margin-bottom: 1.5rem; }
+    [class~="mb-8"] { margin-bottom: 2rem; }
+    [class~="mb-10"] { margin-bottom: 2.5rem; }
+    [class~="mb-12"] { margin-bottom: 3rem; }
+    [class~="mt-1"] { margin-top: .25rem; }
+    [class~="mt-2"] { margin-top: .5rem; }
+    [class~="mt-5"] { margin-top: 1.25rem; }
+    [class~="mt-8"] { margin-top: 2rem; }
+    [class~="ml-1"] { margin-left: .25rem; }
+    [class~="sr-only"] { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
+    [class~="hover:bg-sage/90"]:hover { background-color: #354f3c; }
+    [class~="hover:bg-cream"]:hover { background-color: var(--cream); }
+    [class~="hover:bg-stone-200/80"]:hover { background-color: rgb(231 229 228 / 80%); }
+    [class~="hover:text-sage"]:hover { color: var(--sage); }
+    [class~="hover:underline"]:hover { text-decoration: underline; }
+    [class~="hover:border-sage/40"]:hover { border-color: rgb(61 90 69 / 40%); }
+    [class~="focus:border-sage"]:focus { border-color: var(--sage); }
+    [class~="focus:outline-none"]:focus { outline: none; }
+    [class~="placeholder:text-muted/80"]::placeholder { color: rgb(100 107 102 / 80%); }
+
+    @media (min-width: 640px) {
+      [class~="sm:flex-row"] { flex-direction: row; }
+      [class~="sm:px-5"] { padding-left: 1.25rem; padding-right: 1.25rem; }
+      [class~="sm:text-xl"] { font-size: 1.25rem; line-height: 1.75rem; }
+      [class~="sm:w-auto"] { width: auto; }
+    }
+    @media (min-width: 768px) {
+      [class~="md:flex"] { display: flex; }
+      [class~="md:grid-cols-2"] { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      [class~="md:justify-center"] { justify-content: center; }
+      [class~="md:p-10"] { padding: 2.5rem; }
+      [class~="md:py-24"] { padding-top: 6rem; padding-bottom: 6rem; }
+      [class~="md:py-28"] { padding-top: 7rem; padding-bottom: 7rem; }
+      [class~="md:text-2xl"] { font-size: 1.5rem; line-height: 2rem; }
+      [class~="md:text-4xl"] { font-size: 2.25rem; line-height: 2.5rem; }
+      [class~="md:text-6xl"] { font-size: 3.75rem; line-height: 1; }
+      [class~="md:text-lg"] { font-size: 1.125rem; line-height: 1.75rem; }
+    }
+  </style>
+</head>
+<body class="bg-cream text-charcoal font-sans antialiased selection:bg-sage selection:text-white">
+  <header class="sticky top-0 z-50 border-b border-stone-200/70 bg-cream/95 backdrop-blur-md">
+    <div class="mx-auto flex max-w-6xl items-center justify-between gap-4 px-5 py-4">
+      <a href="#" class="font-serif text-lg font-bold tracking-tight text-sage sm:text-xl md:text-2xl" aria-label="Pahadi Dhaba and Cafe home">
+        PAHADI <span class="font-normal text-charcoal">DHABA &amp; CAFE</span>
+      </a>
+      <nav class="hidden items-center gap-8 text-sm font-medium text-muted md:flex" aria-label="Main navigation">
+        <a href="#about" class="transition hover:text-sage">About</a>
+        <a href="#menu" class="transition hover:text-sage">Menu</a>
+        <a href="#contact" class="transition hover:text-sage">Contact</a>
+      </nav>
+      <a href="https://wa.me/917978276380?text=Hello%2C%20I%27d%20like%20to%20reserve%20a%20table%20at%20Pahadi%20Dhaba%20and%20Cafe." target="_blank" rel="noopener noreferrer" class="inline-flex shrink-0 items-center rounded-full bg-sage px-4 py-2.5 text-sm font-medium text-white shadow-sm transition hover:bg-sage/90 sm:px-5">
+        Reserve Table
+      </a>
+    </div>
+  </header>
+
+  <main>
+    <section class="px-5 py-20 md:py-28">
+      <div class="mx-auto max-w-4xl text-center">
+        <span class="mb-6 inline-block rounded-full bg-sageLight px-4 py-1.5 text-xs font-semibold uppercase tracking-widest text-sage">
+          Patharagadia · Bhubaneswar, Odisha
+        </span>
+        <h1 class="mb-6 font-serif text-4xl font-bold leading-tight text-charcoal md:text-6xl">
+          Rustic Dhaba Flavors, <span class="italic text-sage">Peaceful Cafe Vibes.</span>
+        </h1>
+        <p class="mx-auto mb-10 max-w-2xl text-base leading-relaxed text-muted md:text-lg">
+          From slow-cooked Mutton Champaran and smoky tandoor platters to aromatic biryanis and Chinese favorites—gather with friends and family in a serene, green setting.
+        </p>
+        <div class="flex flex-col items-center justify-center gap-4 sm:flex-row">
+          <a href="https://wa.me/917978276380?text=Hello%2C%20I%27d%20like%20to%20reserve%20a%20table.%20My%20preferred%20time%20and%20party%20size%20are%3A%20" target="_blank" rel="noopener noreferrer" class="inline-flex w-full items-center justify-center rounded-full bg-sage px-8 py-3.5 font-medium text-white shadow-md transition hover:bg-sage/90 sm:w-auto">
+            Reserve via WhatsApp
+          </a>
+          <a href="#menu" class="inline-flex w-full items-center justify-center rounded-full bg-sand px-8 py-3.5 font-medium text-charcoal transition hover:bg-stone-200/80 sm:w-auto">
+            Explore Full Menu
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="scroll-mt-24 border-y border-stone-200/60 bg-sand/60 px-5 py-16 md:py-24">
+      <div class="mx-auto grid max-w-6xl items-center gap-12 md:grid-cols-2">
+        <div>
+          <span class="text-xs font-semibold uppercase tracking-widest text-terracotta">About Us</span>
+          <h2 class="mb-5 mt-2 font-serif text-3xl font-bold text-charcoal md:text-4xl">Warm Hospitality &amp; Hearty Plates in Patharagadia</h2>
+          <p class="mb-4 leading-relaxed text-muted">
+            Located in Chandaka Industrial Estate, Patharagadia, <strong>PAHADI DHABA AND CAFE</strong> blends the comfort of a relaxed cafe with the bold, smoky flavors of a traditional Indian dhaba.
+          </p>
+          <p class="mb-8 leading-relaxed text-muted">
+            Whether you're dropping in for quick starters, a family feast, or an evening dinner with friends, our menu brings together charcoal-grilled tandoor specialties, rich North Indian curries, biryanis, and Indo-Chinese classics.
+          </p>
+          <div class="grid grid-cols-3 gap-4 border-t border-stone-300/60 pt-5">
+            <div><p class="font-serif text-lg font-bold text-sage md:text-2xl">₹450–₹1,200</p><p class="mt-1 text-xs text-muted">Average Per Person</p></div>
+            <div><p class="font-serif text-lg font-bold text-sage md:text-2xl">Multi-Cuisine</p><p class="mt-1 text-xs text-muted">Indian, Tandoor &amp; Chinese</p></div>
+            <div><p class="font-serif text-lg font-bold text-sage md:text-2xl">Group Ready</p><p class="mt-1 text-xs text-muted">Family &amp; Friends Seating</p></div>
+          </div>
+        </div>
+        <div class="rounded-3xl border border-stone-200/80 bg-cream p-8 shadow-sm md:p-10">
+          <h3 class="mb-6 font-serif text-2xl font-semibold text-charcoal">Chef's Signatures</h3>
+          <ul class="space-y-4 text-sm text-muted">
+            <li class="flex items-start gap-3"><span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-sageLight font-bold text-sage" aria-hidden="true">✓</span><span><strong class="text-charcoal">Mutton Champaron (₹845):</strong> Rich, slow-cooked specialty prepared with whole aromatic spices.</span></li>
+            <li class="flex items-start gap-3"><span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-sageLight font-bold text-sage" aria-hidden="true">✓</span><span><strong class="text-charcoal">Barwan Tangdi Kabab (₹499):</strong> Stuffed, melt-in-the-mouth chicken legs marinated in Indian spices.</span></li>
+            <li class="flex items-start gap-3"><span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-sageLight font-bold text-sage" aria-hidden="true">✓</span><span><strong class="text-charcoal">Pahadi Special Veg (₹399):</strong> Garden vegetables, paneer, and mushroom cooked in a mildly sweet, rich gravy.</span></li>
+            <li class="flex items-start gap-3"><span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-sageLight font-bold text-sage" aria-hidden="true">✓</span><span><strong class="text-charcoal">Fresh Tandoor &amp; Seafood:</strong> Whole Tandoori Pomfret, Ajwain Fish Tikka, and Tandoori Prawns.</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="menu" class="scroll-mt-24 px-5 py-16 md:py-24">
+      <div class="mx-auto max-w-6xl">
+        <div class="mb-10 text-center">
+          <span class="text-xs font-semibold uppercase tracking-widest text-terracotta">Our Menu</span>
+          <h2 class="mt-2 font-serif text-3xl font-bold text-charcoal md:text-4xl">Explore What's Cooking</h2>
+          <p class="mt-2 text-sm text-muted">₹450–₹1,200 per person · Filter by category or search a dish below</p>
+        </div>
+        <div class="mx-auto mb-6 max-w-md">
+          <label for="menuSearch" class="sr-only">Search menu dishes</label>
+          <input type="search" id="menuSearch" placeholder="Search dishes (e.g., Paneer, Mutton, Biryani)..." class="w-full rounded-full border border-stone-300/80 bg-white px-5 py-3 text-sm transition placeholder:text-muted/80 focus:border-sage focus:outline-none">
+        </div>
+        <div id="categoryTabs" class="no-scrollbar mb-8 flex items-center justify-start gap-2 overflow-x-auto pb-4 md:justify-center" role="group" aria-label="Filter menu by category"></div>
+        <div id="menuGrid" class="grid gap-5 md:grid-cols-2" aria-live="polite"></div>
+        <p id="emptyState" class="hidden py-12 text-center text-sm text-muted">No dishes matched your search. Try another keyword or select "All".</p>
+      </div>
+    </section>
+
+    <section id="contact" class="scroll-mt-24 border-t border-stone-200/60 bg-sand/60 px-5 py-16 md:py-24">
+      <div class="mx-auto max-w-5xl">
+        <div class="mb-12 text-center">
+          <span class="text-xs font-semibold uppercase tracking-widest text-terracotta">Visit Us</span>
+          <h2 class="mt-2 font-serif text-3xl font-bold text-charcoal md:text-4xl">Location &amp; Reservations</h2>
+        </div>
+        <div class="grid items-stretch gap-8 md:grid-cols-2">
+          <div class="flex flex-col justify-between rounded-3xl border border-stone-200/80 bg-cream p-8">
+            <div class="space-y-6">
+              <div><h3 class="mb-1 text-xs font-semibold uppercase tracking-wider text-terracotta">Address</h3><p class="font-medium leading-relaxed text-charcoal">Plot No. 583, 158, Road, Chandaka Industrial Estate, Patharagadia, Bhubaneswar, Odisha 751024</p></div>
+              <div><h3 class="mb-1 text-xs font-semibold uppercase tracking-wider text-terracotta">Phone &amp; WhatsApp</h3><a href="tel:+917978276380" class="font-medium text-sage hover:underline">+91 79782 76380</a></div>
+              <div><h3 class="mb-1 text-xs font-semibold uppercase tracking-wider text-terracotta">Estimated Cost</h3><p class="font-medium text-charcoal">₹450–₹1,200 per person</p></div>
+            </div>
+            <a href="https://www.google.com/maps/search/?api=1&amp;query=PAHADI+DHABA+AND+CAFE%2C+Plot+No.+583%2C+158%2C+Road%2C+Chandaka+Industrial+Estate%2C+Patharagadia%2C+Bhubaneswar%2C+Odisha+751024" target="_blank" rel="noopener noreferrer" class="mt-8 inline-flex font-medium text-sage hover:underline">Open in Google Maps <span aria-hidden="true" class="ml-1">→</span></a>
+          </div>
+          <div class="flex flex-col justify-center rounded-3xl bg-sage p-8 text-white md:p-10">
+            <span class="mb-3 text-xs font-semibold uppercase tracking-widest text-white/70">Instant Table Booking</span>
+            <h3 class="mb-4 font-serif text-3xl font-semibold">Reserve Your Table on WhatsApp</h3>
+            <p class="mb-8 leading-relaxed text-white/80">Planning a lunch, dinner, or group gathering? Send us a quick message with your preferred time and party size, and our team will confirm your table right away.</p>
+            <a href="https://wa.me/917978276380?text=Hello%2C%20I%27d%20like%20to%20reserve%20a%20table%20at%20Pahadi%20Dhaba%20and%20Cafe.%20Preferred%20time%3A%20%20Party%20size%3A%20" target="_blank" rel="noopener noreferrer" class="inline-flex w-fit items-center justify-center rounded-full bg-white px-6 py-3 font-medium text-sage transition hover:bg-cream">Chat &amp; Reserve on WhatsApp</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="px-5 py-7 text-center text-xs text-muted">
+    © <span id="currentYear">2026</span> PAHADI DHABA AND CAFE · Patharagadia, Bhubaneswar, Odisha 751024
+  </footer>
+
+  <script>
+    const menuItems = [
+      { category: "Recommended", name: "Pahadi Special Veg", price: "₹399.00", desc: "All kinds of vegetables including mushroom & paneer combination with a mildly sweet flavor.", badge: "Chef's Special" },
+      { category: "Recommended", name: "Mutton Champaron", price: "₹845.00", desc: "Authentic slow-cooked Champaran-style mutton prepared with whole aromatic spices.", badge: "Signature" },
+      { category: "Recommended", name: "Barwan Tangdi Kabab", price: "₹499.00", desc: "A delicious melt-in-mouth appetizer made with soft, moist & stuffed chicken leg marinated in aromatic Indian spices.", badge: "Must Try" },
+      { category: "Recommended", name: "Kungpao Chicken", price: "₹359.00", desc: "Cubes of chicken tossed with soya, ginger, garlic & Chinese sauce." },
+      { category: "Recommended", name: "Special Veg Biryani", price: "₹299.00", desc: "Aromatic long-grain basmati rice layered with spiced garden vegetables." },
+      { category: "Recommended", name: "Chilli Mustard Fish", price: "₹399.00", desc: "Diced fish tossed with chilli, ginger, garlic & pungent mustard sauce." },
+      { category: "Recommended", name: "Nimbu Mirchi Fish Tikka", price: "₹499.00", desc: "Boneless fish marinated in lemon juice, chilli & Indian spices cooked in a tandoor oven." },
+      { category: "Recommended", name: "Special Mix Fried Rice (Non Veg)", price: "₹349.00", desc: "Wok-tossed fried rice loaded with chicken, prawn & egg." },
+      { category: "Recommended", name: "Chicken Wrap Prawn", price: "₹599.00", desc: "Prawn wrapped with chicken, served with a spicy hot garlic sauce." },
+      { category: "Recommended", name: "Special Chicken Biryani", price: "₹399.00", desc: "House-special spiced chicken dum biryani served with rich aromatics." },
+      { category: "Recommended", name: "Mushroom Takatak", price: "₹389.00", desc: "Mushrooms tossed with tangy, sweet & sour Indian spices." },
+      { category: "Recommended", name: "Special Mix Noodles (Non Veg)", price: "₹349.00", desc: "Stir-fried noodles loaded with chicken, prawn & egg." },
+      { category: "Soup", name: "Veg Lemon Coriander Soup", price: "₹169.00", desc: "Small diced vegetables with refreshing ginger, garlic, and coriander flavor." },
+      { category: "Soup", name: "Veg Manchow Soup", price: "₹169.00", desc: "Light soya base with minced vegetables, topped with crispy fried noodles." },
+      { category: "Soup", name: "Chicken Sweet Corn Soup", price: "₹229.00", desc: "All-time favorite American corn & chicken mild, thick creamy soup." },
+      { category: "Soup", name: "Chicken Manchow Soup", price: "₹189.00", desc: "Light soya base with minced chicken, topped with crispy fried noodles." },
+      { category: "Soup", name: "Chicken Hot N' Sour Soup", price: "₹189.00", desc: "Nutritious blend of chicken and vegetables with a spicy & sour kick." },
+      { category: "Soup", name: "Veg Burnt Garlic Soup", price: "₹169.00", desc: "Delightful flavor and aroma of golden burnt garlic with finely chopped veggies." },
+      { category: "Tandoor Starter", name: "Chicken Malai Tikka", price: "₹479.00", desc: "Marinated chicken in a creamy base of hung curd, cream cheese, pepper & herbs." },
+      { category: "Tandoor Starter", name: "Tandoori Prawn", price: "₹549.00", desc: "Marinated prawns char-grilled with smoky tandoori spices." },
+      { category: "Tandoor Starter", name: "Paneer Tikka", price: "₹389.00", desc: "Paneer cubes in a spicy yogurt marinade arranged on skewers & grilled in a tandoori oven." },
+      { category: "Tandoor Starter", name: "Bharwa Kumbh Mushroom", price: "₹399.00", desc: "Marinated button mushrooms stuffed with cheese and dry fruits, grilled in the tandoor." },
+      { category: "Tandoor Starter", name: "Ajwain Fish Tikka", price: "₹499.00", desc: "Boneless pieces of fish marinated with spicy & aromatic ajwain, served hot with green chutney." },
+      { category: "Tandoor Starter", name: "Tandoori Pomfret", price: "₹699.00", desc: "Whole pomfret marinated and grilled to perfection with tandoori spices." },
+      { category: "Tandoor Starter", name: "Tandoori Chicken", price: "₹1,259.00", desc: "Whole chicken marinated with yogurt & spices, roasted in a traditional tandoor oven." },
+      { category: "Tandoor Starter", name: "Chicken Tikka", price: "₹469.00", desc: "Classic boneless chicken tikka grilled to perfection and served spicy." },
+      { category: "Starter", name: "Chicken Lollipop", price: "₹349.00", desc: "Crispy deep-fried chicken winglets tossed in fiery Schezwan sauce." },
+      { category: "Starter", name: "Corn Salt N' Pepper", price: "₹249.00", desc: "Crispy fried sweet corn tossed with onion, garlic, salt & crushed pepper." },
+      { category: "Starter", name: "Chilli Paneer", price: "₹289.00", desc: "Batter-fried paneer cubes tossed with bell peppers, onions, and spicy chilli sauce." },
+      { category: "Starter", name: "Fish Finger", price: "₹399.00", desc: "All-time favorite crispy fish fingers marinated with English mustard & paprika." },
+      { category: "Starter", name: "Crispy Chilli Babycorn", price: "₹259.00", desc: "Deep-fried babycorn tossed with onion, ginger, garlic & tangy Chinese sauce." },
+      { category: "Starter", name: "Mushroom Salt N' Pepper", price: "₹289.00", desc: "Crispy fried mushrooms tossed with aromatic ginger, salt & cracked pepper." },
+      { category: "Starter", name: "Honey Ginger Pomfret", price: "₹649.00", desc: "Deep-fried pomfret glazed with sweet honey and zesty ginger." },
+      { category: "Starter", name: "Chicken 65", price: "₹349.00", desc: "Deep-fried marinated chicken tempered with curry leaves, green chilli & yogurt." },
+      { category: "Starter", name: "Crispy Chilli Mushroom", price: "₹299.00", desc: "Crispy fried mushrooms tossed in a spicy, sweet & tangy chilli glaze." },
+      { category: "Starter", name: "Kungpao Paneer", price: "₹299.00", desc: "Paneer cubes tossed with sweet & spicy sauce and crunchy bell peppers." },
+      { category: "Starter", name: "Dragon Chicken", price: "₹349.00", desc: "Crispy chicken strips tossed in the chef's special spicy red sauce." },
+      { category: "Starter", name: "Chilli Chicken", price: "₹329.00", desc: "Classic Indo-Chinese diced chicken tossed with green chillies, onions & soy." },
+      { category: "Starter", name: "Chilli Prawn", price: "₹499.00", desc: "Juicy prawns wok-tossed in a bold, spicy chilli-garlic sauce." },
+      { category: "Starter", name: "Veg Manchurian", price: "₹259.00", desc: "Crisp fried vegetable balls tossed in a classic sweet, tangy & savory Manchurian sauce." },
+      { category: "Starter", name: "Crispy Prawn Hot Garlic", price: "₹499.00", desc: "Deep-fried prawns tossed in a punchy hot garlic sauce." },
+      { category: "Starter", name: "Lemon Butter Fish", price: "₹449.00", desc: "Tender diced fish tossed with fragrant garlic, fresh lemon & butter." },
+      { category: "Veg Main Course", name: "Mix Veg", price: "₹279.00", desc: "Homestyle vegetable curry cooked with garden veggies, spices & herbs in a medium-spiced gravy." },
+      { category: "Veg Main Course", name: "Mutter Paneer", price: "₹339.00", desc: "Cubes of paneer and green peas simmered in an onion, tomato & cashew gravy." },
+      { category: "Veg Main Course", name: "Paneer Butter Masala", price: "₹379.00", desc: "Soft paneer cubes cooked in a rich, creamy butter, tomato & cashew gravy." },
+      { category: "Veg Main Course", name: "Mushroom Masala", price: "₹369.00", desc: "Button mushrooms simmered in a spiced tomato and cashew nut gravy." },
+      { category: "Veg Main Course", name: "Kadhai Veg", price: "₹299.00", desc: "Mixed vegetables tossed with aromatic onions, tomatoes, bell peppers & freshly ground spices." },
+      { category: "Veg Main Course", name: "Veg Diwani Handi", price: "₹299.00", desc: "Mixed vegetables and spinach cooked in a rich, mildly sweet & thick handi gravy." },
+      { category: "Veg Main Course", name: "Paneer Lababdar", price: "₹389.00", desc: "Finger-cut paneer in a creamy, mildly tangy & faintly sweet onion-tomato-cashew gravy." },
+      { category: "Veg Main Course", name: "Mushroom Lababdar", price: "₹389.00", desc: "Mushrooms cooked in a creamy, mildly tangy & faintly sweet onion-tomato-cashew gravy." },
+      { category: "Veg Main Course", name: "Paneer Do Pyaza", price: "₹389.00", desc: "Cubes of paneer cooked with double onions, tomatoes, bell peppers & Indian spices." },
+      { category: "Non-veg Main Course", name: "Chicken Lababdar (Boneless)", price: "₹449.00", desc: "Grilled sliced chicken in a creamy, tangy, faintly sweet onion-tomato-cashew gravy." },
+      { category: "Non-veg Main Course", name: "Fish Masala (Boneless)", price: "₹449.00", desc: "Boneless fish cooked with Indian spices, chopped onion-tomato masala, ginger & garlic." },
+      { category: "Non-veg Main Course", name: "Fish Masala (Bone)", price: "₹299.00", desc: "Bone-in fish cooked with Indian spices, chopped masala, ginger & garlic." },
+      { category: "Non-veg Main Course", name: "Fish Bengali Curry (Boneless)", price: "₹449.00", desc: "Boneless fish simmered with ginger, garlic, tomato, curry leaves & traditional spices." },
+      { category: "Non-veg Main Course", name: "Fish Bengali Curry (Bone)", price: "₹419.00", desc: "Bone-in fish simmered with ginger, garlic, tomato, curry leaves & traditional spices." },
+      { category: "Non-veg Main Course", name: "Mutton Rogan Josh", price: "₹549.00", desc: "Braised mutton flavored with garlic, ginger & aromatic whole spices (cloves, bay leaves, cardamom & cinnamon)." },
+      { category: "Non-veg Main Course", name: "Kadhai Chicken", price: "₹379.00", desc: "Chicken cubes cooked with onions, tomatoes, bell peppers & bold kadhai spices." },
+      { category: "Non-veg Main Course", name: "Chicken Mughlai", price: "₹439.00", desc: "Chicken breast cooked with garlic, onion, ginger & creamy butter-cashew gravy, garnished with egg white." },
+      { category: "Non-veg Main Course", name: "Lahori Murgh (Boneless)", price: "₹449.00", desc: "Julienne cuts of chicken in a medium-spiced tomato, butter & cashew nut gravy." },
+      { category: "Non-veg Main Course", name: "Dhaba Tangdi Masala", price: "₹449.00", desc: "3 pieces of chicken drumsticks prepared in a spicy, rustic Indian dhaba-style gravy." },
+      { category: "Non-veg Main Course", name: "Chicken Rara Masala", price: "₹399.00", desc: "Bone-in chicken cooked together with spiced minced chicken keema in a rich gravy." },
+      { category: "Non-veg Main Course", name: "Mutton Keema Masala", price: "₹449.00", desc: "Minced mutton keema & green peas slow-cooked with robust Indian spices & herbs." },
+      { category: "Non-veg Main Course", name: "Prawn Masala", price: "₹499.00", desc: "Succulent prawns simmered in a rich tomato, cashew gravy & Indian herbs." },
+      { category: "Non-veg Main Course", name: "Chicken Butter Masala", price: "₹399.00", desc: "Marinated grilled chicken served in a velvety cream, butter, tomato & cashew gravy." },
+      { category: "Non-veg Main Course", name: "Mutton Curry Home Style", price: "₹499.00", desc: "Traditional home-style mutton curry cooked with tender potatoes." },
+      { category: "Non-veg Main Course", name: "Chicken Kasa", price: "₹369.00", desc: "Slow-roasted chicken curry cooked with cubed potatoes, tomatoes & rich Indian spices." },
+      { category: "Chinese Main Course", name: "Mushroom Manchurian", price: "₹319.00", desc: "Spiced mushrooms cooked in a savory Indo-Chinese sauce with tomatoes & onions." },
+      { category: "Chinese Main Course", name: "Chicken Manchurian", price: "₹379.00", desc: "Diced chicken tossed in a sweet & savory ginger, garlic and soya sauce." },
+      { category: "Chinese Main Course", name: "Schezwan Mushroom", price: "₹329.00", desc: "Crispy batter-fried mushrooms tossed in an aromatic, spicy Schezwan sauce." },
+      { category: "Chinese Main Course", name: "Prawn In Butter Garlic", price: "₹539.00", desc: "Tender prawns tossed in a rich, glossy butter and roasted garlic sauce." },
+      { category: "Chinese Main Course", name: "Oyster Fish", price: "₹449.00", desc: "Diced fish cooked with ginger, garlic, soya, English vegetables & savory oyster sauce." },
+      { category: "Chinese Main Course", name: "Devil Chicken", price: "₹389.00", desc: "Diced chicken wok-tossed with bell peppers in a fiery red sauce." },
+      { category: "Chinese Main Course", name: "Schezwan Chicken", price: "₹389.00", desc: "Diced chicken tossed in a bold, super-aromatic and spicy Schezwan sauce." },
+      { category: "Chinese Main Course", name: "Garlic Paneer", price: "₹329.00", desc: "Paneer tossed in a spicy, aromatic homemade hot garlic sauce." },
+      { category: "Chinese Main Course", name: "Paneer Manchurian", price: "₹319.00", desc: "Crispy fried paneer tossed in a slightly tangy & umami-rich Manchurian sauce." },
+      { category: "Rice, Noodles & Bread", name: "Mutton Dum Biryani", price: "₹499.00", desc: "Fragrant basmati rice slow-cooked on dum with tender spiced mutton." },
+      { category: "Rice, Noodles & Bread", name: "Chicken Dum Biryani", price: "₹299.00", desc: "Classic aromatic basmati rice layered with marinated chicken and whole spices." },
+      { category: "Rice, Noodles & Bread", name: "Veg Biryani", price: "₹249.00", desc: "Fragrant basmati rice cooked with spiced seasonal vegetables and herbs." },
+      { category: "Rice, Noodles & Bread", name: "Veg Pulao", price: "₹239.00", desc: "Mildly spiced aromatic basmati rice tossed with garden vegetables." },
+      { category: "Rice, Noodles & Bread", name: "Jeera Rice", price: "₹179.00", desc: "Steamed basmati rice tempered with roasted cumin seeds and ghee." },
+      { category: "Rice, Noodles & Bread", name: "Steam Rice", price: "₹149.00", desc: "Fluffy, plain steamed basmati rice." },
+      { category: "Rice, Noodles & Bread", name: "Mix Fried Rice (Non Veg)", price: "₹319.00", desc: "Wok-tossed fried rice with chicken, prawn & egg." },
+      { category: "Rice, Noodles & Bread", name: "Chicken Fried Rice", price: "₹289.00", desc: "Classic wok-tossed rice with diced chicken, scallions & light soy." },
+      { category: "Rice, Noodles & Bread", name: "Egg Fried Rice", price: "₹249.00", desc: "Wok-tossed basmati rice with scrambled egg and spring onions." },
+      { category: "Rice, Noodles & Bread", name: "Burnt Garlic Fried Rice", price: "₹239.00", desc: "Aromatic fried rice infused with crispy golden toasted garlic." },
+      { category: "Rice, Noodles & Bread", name: "Schezwan Fried Rice", price: "₹239.00", desc: "Spicy fried rice tossed in bold house-made Schezwan sauce." },
+      { category: "Rice, Noodles & Bread", name: "Veg Fried Rice", price: "₹219.00", desc: "Classic wok-tossed fried rice with finely diced vegetables." },
+      { category: "Rice, Noodles & Bread", name: "Mix Hakka Noodles (Non Veg)", price: "₹349.00", desc: "Stir-fried Hakka noodles with chicken, prawn & egg." },
+      { category: "Rice, Noodles & Bread", name: "Chicken Hakka Noodles", price: "₹289.00", desc: "Wok-tossed noodles with shredded chicken and crisp vegetables." },
+      { category: "Rice, Noodles & Bread", name: "Egg Hakka Noodles", price: "₹249.00", desc: "Stir-fried noodles tossed with egg, cabbage, carrots & capsicum." },
+      { category: "Rice, Noodles & Bread", name: "Veg Hakka Noodles", price: "₹239.00", desc: "Classic street-style wok-tossed noodles with crunchy julienned vegetables." },
+      { category: "Rice, Noodles & Bread", name: "Lachha Paratha", price: "₹89.00", desc: "Flaky, crispy multi-layered whole wheat tandoori flatbread." }
+    ];
+
+    const categories = [
+      "All", "Recommended", "Soup", "Tandoor Starter", "Starter",
+      "Veg Main Course", "Non-veg Main Course", "Chinese Main Course",
+      "Rice, Noodles & Bread"
+    ];
+    let activeCategory = "Recommended";
+    let searchQuery = "";
+    const tabsContainer = document.getElementById("categoryTabs");
+    const menuGrid = document.getElementById("menuGrid");
+    const emptyState = document.getElementById("emptyState");
+    const searchInput = document.getElementById("menuSearch");
+
+    function renderTabs() {
+      tabsContainer.replaceChildren();
+      categories.forEach((category) => {
+        const button = document.createElement("button");
+        button.type = "button";
+        button.textContent = category;
+        button.setAttribute("aria-pressed", String(category === activeCategory));
+        button.className = `whitespace-nowrap rounded-full px-4 py-2 text-xs font-medium transition md:text-sm ${
+          category === activeCategory
+            ? "bg-sage text-white shadow-sm"
+            : "bg-sand/80 text-charcoal hover:bg-stone-200/80"
+        }`;
+        button.addEventListener("click", () => selectCategory(category));
+        tabsContainer.append(button);
+      });
+    }
+
+    function renderMenu() {
+      const query = searchQuery.trim().toLocaleLowerCase();
+      const filtered = menuItems.filter((item) => {
+        const matchesCategory = activeCategory === "All" || item.category === activeCategory;
+        const searchableText = `${item.name} ${item.desc} ${item.category}`.toLocaleLowerCase();
+        return matchesCategory && (!query || searchableText.includes(query));
+      });
+
+      menuGrid.replaceChildren();
+      emptyState.classList.toggle("hidden", filtered.length !== 0);
+
+      filtered.forEach((item) => {
+        const card = document.createElement("article");
+        card.className = "flex flex-col justify-between rounded-2xl border border-stone-200/80 bg-white/80 p-5 transition hover:border-sage/40";
+
+        const content = document.createElement("div");
+        const heading = document.createElement("div");
+        heading.className = "flex items-start justify-between gap-4";
+        const name = document.createElement("h3");
+        name.className = "text-base font-semibold leading-snug text-charcoal";
+        name.textContent = item.name;
+        heading.append(name);
+
+        if (item.badge) {
+          const badge = document.createElement("span");
+          badge.className = "shrink-0 rounded-full bg-terracotta/10 px-2.5 py-1 text-[10px] font-semibold text-terracotta";
+          badge.textContent = item.badge;
+          heading.append(badge);
+        }
+
+        const description = document.createElement("p");
+        description.className = "mt-2 text-sm leading-relaxed text-muted";
+        description.textContent = item.desc;
+        content.append(heading, description);
+
+        const details = document.createElement("div");
+        details.className = "mt-5 flex items-center justify-between border-t border-stone-200/70 pt-3";
+        const category = document.createElement("span");
+        category.className = "text-xs text-muted";
+        category.textContent = item.category;
+        const price = document.createElement("span");
+        price.className = "font-semibold text-sage";
+        price.textContent = item.price;
+        details.append(category, price);
+        card.append(content, details);
+        menuGrid.append(card);
+      });
+    }
+
+    function selectCategory(category) {
+      activeCategory = category;
+      renderTabs();
+      renderMenu();
+    }
+
+    searchInput.addEventListener("input", (event) => {
+      searchQuery = event.currentTarget.value;
+      if (searchQuery.trim() && activeCategory !== "All") {
+        activeCategory = "All";
+        renderTabs();
+      }
+      renderMenu();
+    });
+
+    document.getElementById("currentYear").textContent = String(new Date().getFullYear());
+    renderTabs();
+    renderMenu();
+  </script>
+</body>
+</html>
